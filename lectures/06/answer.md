@@ -4,11 +4,11 @@
 
 <!-- [tool call] の行は、表示された行をそのまま貼り付けてください。終わらなかった STEP は、空欄のままでかまいません。 -->
 
-- STEP 1 のツールの名前：
-- STEP 2 の [tool call]：
-- STEP 3 の [tool call]：
-- STEP 4 の [tool call]：
-- 気づき・疑問：
+- STEP 1 のツールの名前：`app.agent` は `search_materials`、`app.mcp_agent` は `glossary_search_glossary` と宿題で追加した `glossary_get_lecture_summary`。
+- STEP 2 の [tool call]：`[tool call]   glossary_search_glossary({'query': '3レベル'})`
+- STEP 3 の [tool call]：`[tool call]   fetch_fetch({'url': 'https://modelcontextprotocol.io/'})`
+- STEP 4 の [tool call]：`[tool call]   aws_aws___search_documentation({'search_phrase': 'Amazon S3 Versioning'})`
+- 気づき・疑問：ツールの一覧には名前だけでなく、説明文と引数の型も表示された。fetch は `uvx` でローカルに起動し、AWS Knowledge は URL に接続した。起動方法が異なっていても、どちらもエージェントからツールとして呼び出せた。STEP 2〜4 は検証用モデルで呼び出すツールと引数を指定し、それぞれ用語の定義、MCP 公式サイトの本文、Amazon S3 のバージョニングに関する検索結果が返ることを確認した。Gemini の自動ツール選択は API キー未設定のため未確認。
 
 ## 宿題
 
